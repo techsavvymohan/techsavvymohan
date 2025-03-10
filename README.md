@@ -1,7 +1,8 @@
 - 👋 Hi, I’m @techsavvymohan
-- 👀  I’m passionate about Artificial Intelligence and actively working on cutting-edge Generative AI projects.
-- 💡 My expertise spans Python, Kotlin, Flask, and web technologies, allowing me to create innovative solutions in AI and software development.
-- 💞️ I’m eager to collaborate on AI-driven projects that push the boundaries of innovation and impact.
+- 👀 I’m passionate about Artificial Intelligence, cybersecurity, and actively working on cutting-edge Generative AI projects.
+- 💡 My expertise spans Python, Kotlin, Flask, web technologies, and cybersecurity practices, allowing me to create innovative solutions in AI, software development, and digital security.
+- 💞️  I’m eager to collaborate on projects that push the boundaries of innovation, impact, and secure technology.
+
 - 📫 Reach me at mohansinghdhakrey01@gmail.com 
 
 <!---
